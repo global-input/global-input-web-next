@@ -70,7 +70,7 @@ function FormContent() {
     });
 
     useEffect(() => {
-        if (searchParams.size > 0) {
+        if (searchParams && searchParams.size > 0) {
             const location = {
                 search: `?${searchParams.toString()}`
             };
