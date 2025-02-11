@@ -19,7 +19,7 @@ const ButtonLike = ({ onClick, children }: {
       px-2 py-0.5 text-inherit no-underline cursor-pointer 
       inline-block border border-dotted border-[#ccc] 
       text-[#4872d3] ml-[5px]
-      hover:bg-[rgb(186,208,232)]
+      hover:bg-[rgb(1,2,2)]
     `}
   >
     {children}
