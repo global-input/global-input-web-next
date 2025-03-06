@@ -12,7 +12,7 @@ const ExpandIcon = ({ expand, onClick }: ExpandIconProps) => (
   <div
     onClick={onClick}
     className={twMerge(
-      "box-border relative inline-block bg-white cursor-pointer",
+      "box-border relative inline-block bg-gray-500 cursor-pointer",
       "w-[22px] h-[22px] border-2 border-solid rounded-full -top-[5px] mr-[5px]",
       "text-[rgb(77,104,206)]",
       expand ? "rotate-90" : "rotate-0",
