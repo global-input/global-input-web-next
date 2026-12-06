@@ -12,13 +12,15 @@ self.addEventListener('install', (event) => {
         '/',
         '/manifest.json',
         '/favicon.ico',
-        '/globalInput-512.png',
-        '/globalInput-256.png',
-        '/globalInput-144.png',
-        '/globalInput-96.png',
-        '/globalInput-48.png',
-        '/globalInput-32.png',
-        '/globalInput-16.png',
+        // Lowercase, as the files in public/: S3 URLs are case-sensitive, and one missing
+        // file here makes the whole install fail.
+        '/globalinput-512.png',
+        '/globalinput-256.png',
+        '/globalinput-144.png',
+        '/globalinput-96.png',
+        '/globalinput-48.png',
+        '/globalinput-32.png',
+        '/globalinput-16.png',
         '/offline.html'
       ]);
     })
