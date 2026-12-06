@@ -5,7 +5,7 @@ import { ContactForm } from "./ContactForm"
 
 // Static metadata
 export const metadata = {
-  title: "Global Input App - Contact Us",
+  title: "Contact Us", // the root layout adds " | Global Input App"
   description: "Contact Iterative Solution Limited for inquiries about Global Input App",
 }
 

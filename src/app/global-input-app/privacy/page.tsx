@@ -4,7 +4,6 @@ import { config } from "@/lib/web-config"
 import { useConnectToMobile, ConnectWindow, ConnectButton } from "./mobile-ui"
 import { PageHeader } from "@/components/page-header"
 import { PageFooter } from "@/components/page-footer"
-import { usePageTitle } from "@/lib/page-metadata"
 
 const BulletItem = ({ children }: { children: React.ReactNode }) => (
   <li className="py-2 m-0 text-lg leading-relaxed before:content-[\'•\'] before:pr-[15px] before:text-white">
@@ -14,7 +13,6 @@ const BulletItem = ({ children }: { children: React.ReactNode }) => (
 
 export default function PrivacyPage() {
   const mobile = useConnectToMobile()
-  usePageTitle("Global Input App - Privacy Policy")
 
   return (
     <div className="min-h-screen bg-[rgb(114,164,210)] min-[880px]:bg-white min-[880px]:bg-[url('/images/background.svg')] min-[880px]:bg-no-repeat min-[880px]:bg-cover min-[880px]:bg-fixed min-[1900px]:bg-[length:150%]">

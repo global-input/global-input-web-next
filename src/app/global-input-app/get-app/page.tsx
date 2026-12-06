@@ -7,7 +7,6 @@ import { PageHeader } from "@/components/page-header"
 import { PageFooter } from "@/components/page-footer"
 import { useConnectToMobile } from "./mobile-ui"
 import { config } from "@/lib/web-config"
-import { usePageTitle } from "@/lib/page-metadata"
 
 const ButtonLink = ({ href, children }: { href: string, children: React.ReactNode }) => (
   <a 
@@ -36,7 +35,6 @@ const WebAppBadge = () => (
 
 export default function GetAppPage() {
   useConnectToMobile()
-  usePageTitle("Global Input App - Get It Free")
 
   return (
     <div className="flex flex-col justify-start items-center w-full text-white bg-[rgb(97,136,204)] min-h-screen
