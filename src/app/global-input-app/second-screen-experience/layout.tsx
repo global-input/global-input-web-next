@@ -3,9 +3,9 @@ import type { ReactNode } from "react";
 
 // The page's title; the root layout adds " | Global Input App".
 export const metadata: Metadata = {
-  title: "Second Screen Experience",
+  title: "Phone Keyboard and Second Screen for TV Apps",
   description:
-    "Instant second screen for streaming services: add second screen capabilities with JSON-based UI definitions, and mobile keyboard input for Smart TVs.",
+    "Give viewers a phone keyboard for your TV app. Try QR pairing and playback controls, then learn how to define a second-screen interface in JSON.",
 };
 
 export default function Layout({ children }: { children: ReactNode }) {
